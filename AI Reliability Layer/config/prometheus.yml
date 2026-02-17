@@ -1,0 +1,16 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+  external_labels:
+    monitor: 'ai-reliability-layer'
+
+scrape_configs:
+  - job_name: 'reliability-layer'
+    static_configs:
+      - targets: ['reliability-layer:8000']
+        labels:
+          service: 'ai-reliability'
+    
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']

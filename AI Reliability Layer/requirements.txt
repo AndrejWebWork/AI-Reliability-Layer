@@ -1,0 +1,54 @@
+# AI Reliability Layer - 100% Free Dependencies
+# Core scientific computing
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Data handling
+pandas>=2.0.0
+
+# Machine learning utilities
+scikit-learn>=1.3.0
+
+# Drift detection (free, open-source)
+alibi-detect>=0.11.0
+
+# Streaming ML (free)
+river>=0.18.0
+
+# Conformal prediction (free)
+mapie>=0.6.0
+
+# Statistical modeling
+statsmodels>=0.14.0
+
+# Graph analysis (causal graphs)
+networkx>=3.0
+
+# Time series
+prophet>=1.1.0
+
+# Metrics and monitoring (free, self-hosted)
+prometheus-client>=0.17.0
+
+# Database
+# SQLite (built-in to Python)
+# DuckDB for analytics
+duckdb>=0.9.0
+
+# Serialization
+pyarrow>=13.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Type checking
+mypy>=1.5.0
+
+# Code quality
+black>=23.0.0
+flake8>=6.1.0
+
+# Documentation
+mkdocs>=1.5.0
+mkdocs-material>=9.0.0
